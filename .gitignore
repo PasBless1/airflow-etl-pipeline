@@ -1,0 +1,38 @@
+# Airflow runtime artifacts — never commit these
+logs/
+plugins/
+
+# Large generated CSV data files — generate locally with scripts/generate_sample_data.py
+sample_files/employees_large.csv
+sample_files/sales_transactions.csv
+sample_files/customer_support_tickets.csv
+sample_files/healthcare_records.csv
+sample_files/product_inventory.csv
+sample_files/website_analytics.csv
+
+# Environment variables — copy .env.example to .env and fill in values
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.python-version
+venv/
+
+# Airflow generated files
+airflow.db
+airflow.cfg
+webserver_config.py
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Postgres data volume (Docker managed)
+postgres-db-volume/
